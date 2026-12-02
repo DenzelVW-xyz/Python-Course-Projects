@@ -7,3 +7,4 @@ try:
     a / b
 except ZeroDivisionError as e:
     print("You encountered the following error:", e)
+    print("You may not divide by zero.")
