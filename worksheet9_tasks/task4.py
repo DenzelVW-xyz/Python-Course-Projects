@@ -4,12 +4,7 @@ filename = "words.txt"
 
 
 def letter_check(word):
-    for letter in word:
-        if letter.isalpha():
-            pass
-        else:
-            return False
-    return True
+    return word.isalpha()
 
 
 while correct_strings != True:
